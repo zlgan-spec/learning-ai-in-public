@@ -25,6 +25,7 @@
 - [Matt Pocock](https://github.com/mattpocock) - TypeScript 名师，现在专注 AI 编程教学。他的 [skills](https://github.com/mattpocock/skills) 虽然写给工程师，但做项目的思路对非研发很有参考价值
 - [Zara Zhang](https://github.com/zarazhangrui) - 非技术背景的 AI 玩家，代表作 [frontend-slides](https://github.com/zarazhangrui/frontend-slides)（让 AI 做网页 PPT）和 [codebase-to-course](https://github.com/zarazhangrui/codebase-to-course)（把代码仓库变成给非技术同学看的互动课程）。小红书也有更新
 - [卡兹克 khazix-skills](https://github.com/KKKKhazix/khazix-skills) - 公众号「数字生命卡兹克」作者开源的 skill 合集。追 AI 最新动态看他的公众号
+- [Marty Cagan / SVPG](https://www.svpg.com/) - 硅谷产品方法论的源头，《启示录》《赋能》等书的作者。用 AI 做东西之前先想清楚做什么、给谁做，这套书补的就是这层基本功
 
 ## 搞懂 AI
 

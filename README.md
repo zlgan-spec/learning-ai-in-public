@@ -25,6 +25,7 @@ A short list, on purpose: only people who actually build things and explain how.
 - [Matt Pocock](https://github.com/mattpocock) - A well-known TypeScript educator now focused on teaching AI coding. His [skills](https://github.com/mattpocock/skills) are written for engineers, but the way he approaches projects is a great reference for non-developers too
 - [Zara Zhang](https://github.com/zarazhangrui) - An AI tinkerer from a non-technical background, best known for [frontend-slides](https://github.com/zarazhangrui/frontend-slides) (web-based slides made by AI) and [codebase-to-course](https://github.com/zarazhangrui/codebase-to-course) (turns any codebase into an interactive course for non-technical learners). Also active on Xiaohongshu
 - [Khazix - khazix-skills](https://github.com/KKKKhazix/khazix-skills) - An open-source skill collection by the author of the WeChat account "数字生命卡兹克" (Digital Life Khazix). Follow the account for the latest AI news (in Chinese)
+- [Marty Cagan / SVPG](https://www.svpg.com/) - The source of much of Silicon Valley's product thinking; author of Inspired, Empowered and more. Before building anything with AI, get clear on what to build and for whom - these books cover that groundwork
 
 ## Understanding AI
 
