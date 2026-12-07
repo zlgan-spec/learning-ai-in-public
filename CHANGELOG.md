@@ -18,8 +18,9 @@ The README shows only what is worth reading now. This file keeps the rules, ever
 
 ## 变化 · Changes
 
-- 2026-12-07 · 改名 Renamed · tried-and-true-ai → learning-ai-in-public；首页加「先看什么」；「网页设计灵感」「网页组件与动效」合并为「做网页」，17 条移到专题页 / README gains "Start here"; the two web sections merge into "Building web pages", 17 entries move to a topic page
-- 2026-12-07 · 进 Added· Claude Code、Codex、Grok Bot、Gary Chen、课代表立正、Lauren Tan、鱼皮的 AI 知识库
+- 2026-12-07 · 进 Added · Lenny Rachitsky、OpenRouter、Superlinear Academy
+- 2026-12-07 · 改名 Renamed · tried-and-true-ai → learning-ai-in-public；首页加「先看什么」；「网页设计灵感」「网页组件与动效」整体移到专题页，首页从「用 AI 做出第一个作品」一步链过去 / README gains "Where to start"; the two web sections move whole to a topic page, linked from step 02
+- 2026-12-07 · 进 Added · Claude Code、Codex、Grok Bot、Gary Chen、课代表立正、Lauren Tan、鱼皮的 AI 知识库
 - 2026-10-29 · 进 Added · Mem0、Marty Cagan / SVPG
 - 2026-10-14 · 进 Added · Supabase、Curated、Aceternity UI、Magic UI、Codrops
 - 2026-10-13 · 进 Added · VibeHub、Andrej Karpathy；出 Removed · Shopify Academy
