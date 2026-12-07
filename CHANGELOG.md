@@ -1,0 +1,33 @@
+# 收录与退出 · Changelog
+
+首页只放现在值得看的。这里记规则、每次的进出，和已经移出的条目。
+The README shows only what is worth reading now. This file keeps the rules, every change, and the entries that left.
+
+## 规则 · Rules
+
+- 进：我在真实项目里用过至少一次、还会再用；写得出「我怎么用」那句。别人推荐的先放 Issues，我用过再收
+  In: I have used it in a real project at least once and will use it again, and I can say how I use it. Suggestions go to Issues first; they get in once I have used them
+- 出，满足任一条：半年没再用；有更好的替代进来（替换，不并列）；资源停更、下线或改收费
+  Out, any one of: not used for six months; a better replacement came in (replace, don't stack); the resource stopped updating, shut down, or went paid
+- 一个人只收一条，链接给他最值得看的平台，课和仓库写在描述里
+  One entry per person, linking to wherever they are most worth reading; courses and repos go in the description
+- 某一栏超过 8 条就拆成专题页，首页只留 3 个起点
+  A section over 8 entries moves to a topic page; the README keeps 3 starting points
+- 视频发布那天打一个 tag，视频说明里放 tag 链接，之后仓库怎么变，看视频的人都能找到当时的版本
+  Tag the repo the day the video goes out and link the tag in the video description, so viewers can always find the version they saw
+
+## 变化 · Changes
+
+- 2026-12-07 · 改名 Renamed · tried-and-true-ai → learning-ai-in-public；首页加「先看什么」；「网页设计灵感」「网页组件与动效」合并为「做网页」，17 条移到专题页 / README gains "Start here"; the two web sections merge into "Building web pages", 17 entries move to a topic page
+- 2026-12-07 · 进 Added· Claude Code、Codex、Grok Bot、Gary Chen、课代表立正、Lauren Tan、鱼皮的 AI 知识库
+- 2026-10-29 · 进 Added · Mem0、Marty Cagan / SVPG
+- 2026-10-14 · 进 Added · Supabase、Curated、Aceternity UI、Magic UI、Codrops
+- 2026-10-13 · 进 Added · VibeHub、Andrej Karpathy；出 Removed · Shopify Academy
+- 2026-09-30 · 首批 25 条上线 / First 25 entries
+
+## 已移出 · Retired
+
+出不是删。移出的条目留在这里，写一句为什么。
+Leaving the list is not deletion. Retired entries stay here with one line on why.
+
+- [Shopify Academy](https://academy.shopify.com/) - 2026-10-13 移出，课程 2026-10-29 下线 / removed 2026-10-13, the courses shut down on 2026-10-29
