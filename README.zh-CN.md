@@ -66,7 +66,7 @@
 比起追 AI 热点，我更喜欢关注那些真正用 AI 做东西，并愿意公开分享实践过程的人。
 
 - [Andrej Karpathy](https://x.com/karpathy) — OpenAI 创始成员、前特斯拉 AI 负责人，Vibe Coding 一词的提出者。推荐他的 Deep Dive into LLMs like ChatGPT，对非技术背景的人很友好。
-- [Matt Pocock](https://github.com/mattpocock) — 从 TypeScript 教学到 AI 编程实践。他的 [Skills](https://github.com/mattpocock/skills) 虽然面向工程师，但其中解决问题、拆解任务和推进项目的方法同样值得非研发学习。
+- [Matt Pocock](https://github.com/mattpocock) ⭐ — 从 TypeScript 教学到 AI 编程实践。他的 [Skills](https://github.com/mattpocock/skills) 虽然面向工程师，但其中解决问题、拆解任务和推进项目的方法同样值得非研发学习。
 - [Zara Zhang](https://github.com/zarazhangrui) — 非技术背景的 AI 实践者。推荐她的 [frontend-slides](https://github.com/zarazhangrui/frontend-slides) 和 [codebase-to-course](https://github.com/zarazhangrui/codebase-to-course)，也可以在小红书关注她。
 - [卡兹克](https://github.com/KKKKhazix/khazix-skills) — 公众号「数字生命卡兹克」作者，分享 AI 应用与实践，也开源了自己的 Skills 合集。
 - [Marty Cagan / SVPG](https://www.svpg.com/) — 《启示录》《赋能》等产品经典书籍的作者。AI 降低了实现想法的门槛，但做什么、为谁做，仍然需要产品思维。
@@ -86,6 +86,8 @@
 - [Codex](https://openai.com/codex) — OpenAI 的 AI 编程助手。我也会让它和 Claude Code 分别给出方案，作为彼此的第二意见。
 - [Grok Bot](https://x.com/bot) — 可以探索多 Agent 协作。我用它搭建了一个帮我做调研和写稿的 AI 小团队。
 - [OpenRouter](https://openrouter.ai/) ⭐ — 通过统一接口调用不同厂商的 AI 模型。适合想尝试不同模型或搭建 AI 工作流的人，需要配置 API Key。
+
+想知道其他 Agent 什么情况下值得考虑，看专题页：[AI Agent 怎么选：从你想完成的事开始 →](topics/ai-agents.zh-CN.md)
 
 **Skills**
 

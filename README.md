@@ -66,7 +66,7 @@ No need to scroll communities every day. Go in with a specific question, or let 
 Rather than chasing AI news, I prefer to follow people who actually build with AI and share how they do it.
 
 - [Andrej Karpathy](https://x.com/karpathy) — OpenAI founding member, former head of AI at Tesla, and the person who coined "vibe coding". His Deep Dive into LLMs like ChatGPT is friendly to non-technical viewers.
-- [Matt Pocock](https://github.com/mattpocock) — From TypeScript teaching to AI coding practice. His [Skills](https://github.com/mattpocock/skills) are written for engineers, but the way he solves problems, breaks down tasks and moves projects forward is just as useful for non-developers.
+- [Matt Pocock](https://github.com/mattpocock) ⭐ — From TypeScript teaching to AI coding practice. His [Skills](https://github.com/mattpocock/skills) are written for engineers, but the way he solves problems, breaks down tasks and moves projects forward is just as useful for non-developers.
 - [Zara Zhang](https://github.com/zarazhangrui) — An AI builder from a non-technical background. See her [frontend-slides](https://github.com/zarazhangrui/frontend-slides) and [codebase-to-course](https://github.com/zarazhangrui/codebase-to-course); she also posts on Xiaohongshu.
 - [Khazix](https://github.com/KKKKhazix/khazix-skills) — Author of the WeChat account "数字生命卡兹克" (Digital Life Khazix), sharing AI practice and an open-source skills collection.
 - [Marty Cagan / SVPG](https://www.svpg.com/) — Author of Inspired, Empowered and other product classics. AI lowers the cost of building an idea, but what to build and for whom still takes product thinking.
@@ -86,6 +86,8 @@ My habit: first check whether someone has already solved a similar problem, then
 - [Codex](https://openai.com/codex) — OpenAI's AI coding assistant. I also have it and Claude Code each propose a plan, as a second opinion on each other.
 - [Grok Bot](https://x.com/bot) — A way into multi-agent collaboration. I used it to set up a small AI team that does research and drafting for me.
 - [OpenRouter](https://openrouter.ai/) ⭐ — One interface for models from different providers. For when you want to try different models or build an AI workflow; you'll need to set up an API key.
+
+To see when other agents are worth considering, go to the topic page: [Choosing an AI agent: start from what you want to get done →](topics/ai-agents.md)
 
 **Skills**
 
