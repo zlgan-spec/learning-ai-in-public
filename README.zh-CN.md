@@ -28,12 +28,12 @@
 
 **01 · 理解 AI**
 
-推荐从 [Karpathy 的 Deep Dive into LLMs](https://x.com/karpathy) 开始，了解 AI 的基本原理、能力与局限。
+推荐从 [Karpathy 的 Deep Dive into LLMs](https://www.youtube.com/watch?v=7xTGNNLPyMI) 开始，了解 AI 的基本原理、能力与局限。
 遇到不懂的概念，直接问 AI。AI 时代，AI 本身就是最好的老师之一。
 
 **02 · 用 AI 做出第一个作品**
 
-安装 [Claude Code](https://claude.com/claude-code) 或 [Codex](https://openai.com/codex)，推荐先看 [Gary Chen 的 Claude Code 入门视频](https://www.youtube.com/watch?v=29F96QJEf6o)。找一个自己想解决的小问题，动手做起来。
+安装 [Claude Code](https://claude.com/claude-code) 或 [Codex](https://openai.com/codex)，推荐先看 [Gary Chen 的 Claude Code 入门课](https://zlgan-spec.github.io/youtube-to-articles-hub/)，可以看视频，也可以读文章版。找一个自己想解决的小问题，动手做起来。
 也可以去 [skills.sh](https://www.skills.sh/) 找现成的 Skill，尝试改成自己的版本。
 想做网页的话，灵感、组件和动效的参考都在专题页：[做网页：灵感、组件与动效 →](topics/web-design.zh-CN.md)
 
@@ -92,6 +92,7 @@
 - [skills.sh](https://www.skills.sh/) — 发现和获取 Agent Skills 的平台。我会定期逛逛，找到合适的 Skill 就拿来改。
 - [ponytail](https://github.com/DietrichGebert/ponytail) — 帮助 AI 减少不必要的代码和过度设计，让实现更简单。
 - [taste-skill](https://github.com/Leonxlnx/taste-skill) — 给 AI 提供设计审美和视觉规范，改善千篇一律的 AI 生成页面。
+- [drawing-diagrams](https://github.com/zlgan-spec/drawing-diagrams) — 我自己维护的 skill，让 AI 把一个仓库的结构或一个想法画成干净的结构图。拆解看不懂的大项目、把自己的想法画出来讲给别人，都靠它；画图本身就是一种学习方式。
 
 **开发与效率工具**
 

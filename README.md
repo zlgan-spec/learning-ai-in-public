@@ -28,12 +28,12 @@ You don't need to learn everything before you begin. Find the stage you're at an
 
 **01 · Understand AI**
 
-Start with [Karpathy's Deep Dive into LLMs](https://x.com/karpathy) to get the basics: how AI works, what it can do, and where it falls short.
+Start with [Karpathy's Deep Dive into LLMs](https://www.youtube.com/watch?v=7xTGNNLPyMI) to get the basics: how AI works, what it can do, and where it falls short.
 When a term is new to you, ask an AI. In the AI era, AI itself is one of the best teachers.
 
 **02 · Make your first thing with AI**
 
-Install [Claude Code](https://claude.com/claude-code) or [Codex](https://openai.com/codex), and watch [Gary Chen's intro to Claude Code](https://www.youtube.com/watch?v=29F96QJEf6o) first. Then pick a small problem you actually want solved and build it.
+Install [Claude Code](https://claude.com/claude-code) or [Codex](https://openai.com/codex), and start with [Gary Chen's intro course on Claude Code](https://zlgan-spec.github.io/youtube-to-articles-hub/), which you can watch or read as articles. Then pick a small problem you actually want solved and build it.
 You can also browse [skills.sh](https://www.skills.sh/) for a ready-made skill and adapt it to your needs.
 If what you want to build is a web page, the references for inspiration, components and motion are on the topic page: [Building web pages: inspiration, components and motion →](topics/web-design.md)
 
@@ -92,6 +92,7 @@ My habit: first check whether someone has already solved a similar problem, then
 - [skills.sh](https://www.skills.sh/) — A place to discover and get agent skills. I browse it regularly and adapt whatever fits.
 - [ponytail](https://github.com/DietrichGebert/ponytail) — Helps AI cut unnecessary code and over-engineering, so the result stays simple.
 - [taste-skill](https://github.com/Leonxlnx/taste-skill) — Gives AI design taste and visual guidelines, so pages stop looking like every other AI-generated page.
+- [drawing-diagrams](https://github.com/zlgan-spec/drawing-diagrams) — A skill I maintain that has AI draw a clean structure diagram of a repo or an idea. I use it to break down big projects I can't read and to turn my own ideas into something I can explain; drawing is itself a way of learning.
 
 **Development & productivity tools**
 
