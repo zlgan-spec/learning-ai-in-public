@@ -82,10 +82,11 @@ My habit: first check whether someone has already solved a similar problem, then
 
 **AI assistants**
 
-- [Claude Code](https://claude.com/claude-code) — My main AI tool, for writing documents, building web pages and small apps. You don't need to learn to code first.
-- [Codex](https://openai.com/codex) — OpenAI's AI coding assistant. I also have it and Claude Code each propose a plan, as a second opinion on each other.
-- [Grok Bot](https://x.com/bot) — A way into multi-agent collaboration. I used it to set up a small AI team that does research and drafting for me.
-- [OpenRouter](https://openrouter.ai/) ⭐ — One interface for models from different providers. For when you want to try different models or build an AI workflow; you'll need to set up an API key.
+The three I mainly use right now, in order:
+
+1. [Claude Code](https://claude.com/claude-code) — My main AI tool, for writing documents, building web pages and small apps. You don't need to learn to code first.
+2. [Codex](https://openai.com/codex) — OpenAI's AI coding assistant. I also have it and Claude Code each propose a plan, as a second opinion on each other.
+3. [Gemini](https://gemini.google.com/) and [Grok Bot](https://x.com/bot) — Gemini is Google's AI assistant. Grok Bot is a way into multi-agent collaboration; I used it to set up a small AI team that does research and drafting for me.
 
 To see when other agents are worth considering, go to the topic page: [Choosing an AI agent: start from what you want to get done →](topics/ai-agents.md)
 
@@ -98,6 +99,7 @@ To see when other agents are worth considering, go to the topic page: [Choosing 
 
 **Development & productivity tools**
 
+- [OpenRouter](https://openrouter.ai/) ⭐ — One interface for models from different providers. For when you want to try different models or build an AI workflow; you'll need to set up an API key.
 - [Supabase](https://supabase.com/) — The backend platform vibe coders reach for: data storage, user management, login and more.
 - [Mem0](https://mem0.ai/) — Long-term memory for AI agents, for exploring memory across sessions and agents. More advanced; Claude Code has a plugin for it.
 - [pptx2html-turbo](https://github.com/brnyxx/pptx2html-turbo) — Converts existing PowerPoint files to HTML so AI can read and edit them. Has an online version; no coding needed.

@@ -15,12 +15,12 @@ The README shows only what is worth reading now. This file keeps the rules, ever
   A section over 8 entries moves to a topic page; the README keeps 3 starting points
 - 视频发布那天打一个 tag，视频说明里放 tag 链接，之后仓库怎么变，看视频的人都能找到当时的版本
   Tag the repo the day the video goes out and link the tag in the video description, so viewers can always find the version they saw
-- 专题页「AI Agent 怎么选」单独一套：条目分「我在用」和「值得关注」。入选：解决一个明确的问题，比现有条目有值得关注的区别；官网发布不等于值得收。保留：仍值得推荐，信息能核实。退出：停止提供、被替代，或我不再推荐，移到下面「已移出」并留一句原因
-  The topic page "Choosing an AI agent" has its own rules: entries are marked "I use it" or "worth watching". In: it solves one clear problem and differs from existing entries in a way that matters; an official launch alone is not enough. Stay: still worth recommending and verifiable. Out: discontinued, replaced, or no longer recommended by me; it moves to "Removed" below with a one-line reason
+- 专题页「AI Agent 怎么选」单独一套，不要求我亲测。入选：解决一个明确的问题，比现有条目有值得关注的区别；官网发布不等于值得收。保留：仍值得推荐，信息能核实。退出：停止提供、被替代，或我不再推荐，移到下面「已移出」并留一句原因
+  The topic page "Choosing an AI agent" has its own rules and does not require that I have used the product. In: it solves one clear problem and differs from existing entries in a way that matters; an official launch alone is not enough. Stay: still worth recommending and verifiable. Out: discontinued, replaced, or no longer recommended by me; it moves to "Removed" below with a one-line reason
 
 ## 变化 · Changes
 
-- 2026-12-07 · 进 Added · 专题页「AI Agent 怎么选」，首页「AI 助手」链过去；Matt Pocock 加 ⭐ / New topic page "Choosing an AI agent", linked from "AI assistants"; Matt Pocock starred
+- 2026-12-07 · 进 Added · 专题页「AI Agent 怎么选」，首页「AI 助手」链过去并改成我主要用的三个（加 Gemini），OpenRouter 挪到「开发与效率工具」；Matt Pocock 加 ⭐ / New topic page "Choosing an AI agent", linked from "AI assistants", which now lists the three I mainly use (Gemini added); OpenRouter moves to dev tools; Matt Pocock starred
 - 2026-12-07 · 进 Added · Lenny Rachitsky、OpenRouter、Superlinear Academy、drawing-diagrams；01 步链到 Karpathy 视频本身，02 步链到 youtube-to-articles-hub / step 01 now links the Karpathy video itself, step 02 links youtube-to-articles-hub
 - 2026-12-07 · 改名 Renamed · tried-and-true-ai → learning-ai-in-public；首页加「先看什么」；「网页设计灵感」「网页组件与动效」整体移到专题页，首页从「用 AI 做出第一个作品」一步链过去 / README gains "Where to start"; the two web sections move whole to a topic page, linked from step 02
 - 2026-12-07 · 进 Added · Claude Code、Codex、Grok Bot、Gary Chen、课代表立正、Lauren Tan、鱼皮的 AI 知识库

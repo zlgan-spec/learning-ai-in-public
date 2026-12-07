@@ -82,10 +82,11 @@
 
 **AI 助手**
 
-- [Claude Code](https://claude.com/claude-code) — 我的主力 AI 工具，用来写文档、做网页、开发小工具。不必先学会编程。
-- [Codex](https://openai.com/codex) — OpenAI 的 AI 编程助手。我也会让它和 Claude Code 分别给出方案，作为彼此的第二意见。
-- [Grok Bot](https://x.com/bot) — 可以探索多 Agent 协作。我用它搭建了一个帮我做调研和写稿的 AI 小团队。
-- [OpenRouter](https://openrouter.ai/) ⭐ — 通过统一接口调用不同厂商的 AI 模型。适合想尝试不同模型或搭建 AI 工作流的人，需要配置 API Key。
+我目前主要用的三个，按顺序：
+
+1. [Claude Code](https://claude.com/claude-code) — 我的主力 AI 工具，用来写文档、做网页、开发小工具。不必先学会编程。
+2. [Codex](https://openai.com/codex) — OpenAI 的 AI 编程助手。我也会让它和 Claude Code 分别给出方案，作为彼此的第二意见。
+3. [Gemini](https://gemini.google.com/) 和 [Grok Bot](https://x.com/bot) — Gemini 是 Google 的 AI 助手。Grok Bot 可以探索多 Agent 协作。我用它搭建了一个帮我做调研和写稿的 AI 小团队。
 
 想知道其他 Agent 什么情况下值得考虑，看专题页：[AI Agent 怎么选：从你想完成的事开始 →](topics/ai-agents.zh-CN.md)
 
@@ -98,6 +99,7 @@
 
 **开发与效率工具**
 
+- [OpenRouter](https://openrouter.ai/) ⭐ — 通过统一接口调用不同厂商的 AI 模型。适合想尝试不同模型或搭建 AI 工作流的人，需要配置 API Key。
 - [Supabase](https://supabase.com/) — Vibe Coding 常用的后端平台，可以解决数据存储、用户管理、登录等需求。
 - [Mem0](https://mem0.ai/) — 为 AI Agent 提供长期记忆能力，适合探索跨会话、跨 Agent 的记忆管理。偏进阶，Claude Code 也有相关插件。
 - [pptx2html-turbo](https://github.com/brnyxx/pptx2html-turbo) — 将已有 PPT 转换成 HTML，方便 AI 进一步理解和编辑。有在线版本，不需要写代码。
