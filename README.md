@@ -95,6 +95,7 @@ To see when other agents are worth considering, go to the topic page: [Choosing 
 - [skills.sh](https://www.skills.sh/) — A place to discover and get agent skills. I browse it regularly and adapt whatever fits.
 - [ponytail](https://github.com/DietrichGebert/ponytail) — Helps AI cut unnecessary code and over-engineering, so the result stays simple.
 - [taste-skill](https://github.com/Leonxlnx/taste-skill) — Gives AI design taste and visual guidelines, so pages stop looking like every other AI-generated page.
+- [ibelick/skills](https://github.com/ibelick/skills) — A set of skills for building interfaces. They can extract the palette, fonts and key elements from a site or an image, clean up spacing and hierarchy, and audit an existing page.
 - [drawing-diagrams](https://github.com/zlgan-spec/drawing-diagrams) — A skill I maintain that has AI draw a clean structure diagram of a repo or an idea. I use it to break down big projects I can't read and to turn my own ideas into something I can explain; drawing is itself a way of learning.
 
 **Development & productivity tools**
