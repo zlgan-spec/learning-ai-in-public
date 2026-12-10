@@ -98,6 +98,12 @@
 - [ibelick/skills](https://github.com/ibelick/skills) — 一组做界面的 Skills。可以从一个网站或一张图里提取配色、字体和关键元素，也可以整理间距和层级、给现有页面做体检。
 - [drawing-diagrams](https://github.com/zlgan-spec/drawing-diagrams) — 我自己维护的 skill，让 AI 把一个仓库的结构或一个想法画成干净的结构图。拆解看不懂的大项目、把自己的想法画出来讲给别人，都靠它；画图本身就是一种学习方式。
 
+**看模型**
+
+- [Artificial Analysis](https://artificialanalysis.ai/) — 横向对比各家模型的能力、速度和价格。新模型出来、或要给某件事挑模型时，先来这里看看排名。
+- [Arena](https://arena.ai/)（原 LMArena）— 大家匿名对比两个模型的回答再投票，看的是用起来的体感：哪个模型的回答更受欢迎。
+- [OpenRouter Rankings](https://openrouter.ai/rankings) — 按实际调用量排名，看大家真正在用哪些模型。
+
 **开发与效率工具**
 
 - [OpenRouter](https://openrouter.ai/) ⭐ — 通过统一接口调用不同厂商的 AI 模型。适合想尝试不同模型或搭建 AI 工作流的人，需要配置 API Key。

@@ -20,6 +20,7 @@ The README shows only what is worth reading now. This file keeps the rules, ever
 
 ## 变化 · Changes
 
+- 2026-12-10 · 进 Added · 新栏目「看模型」：Artificial Analysis、Arena（原 LMArena）、OpenRouter Rankings / New section "Comparing models": Artificial Analysis, Arena (formerly LMArena), OpenRouter Rankings
 - 2026-12-07 · 进 Added · ibelick/skills（做界面的一组 Skills）/ a set of skills for building interfaces
 - 2026-12-07 · 进 Added · 专题页「AI Agent 怎么选」，首页「AI 助手」链过去并改成我主要用的三个（加 Gemini），OpenRouter 挪到「开发与效率工具」；Matt Pocock 加 ⭐ / New topic page "Choosing an AI agent", linked from "AI assistants", which now lists the three I mainly use (Gemini added); OpenRouter moves to dev tools; Matt Pocock starred
 - 2026-12-07 · 进 Added · Lenny Rachitsky、OpenRouter、Superlinear Academy、drawing-diagrams；01 步链到 Karpathy 视频本身，02 步链到 youtube-to-articles-hub / step 01 now links the Karpathy video itself, step 02 links youtube-to-articles-hub

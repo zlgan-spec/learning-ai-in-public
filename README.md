@@ -98,6 +98,12 @@ To see when other agents are worth considering, go to the topic page: [Choosing 
 - [ibelick/skills](https://github.com/ibelick/skills) — A set of skills for building interfaces. They can extract the palette, fonts and key elements from a site or an image, clean up spacing and hierarchy, and audit an existing page.
 - [drawing-diagrams](https://github.com/zlgan-spec/drawing-diagrams) — A skill I maintain that has AI draw a clean structure diagram of a repo or an idea. I use it to break down big projects I can't read and to turn my own ideas into something I can explain; drawing is itself a way of learning.
 
+**Comparing models**
+
+- [Artificial Analysis](https://artificialanalysis.ai/) — Compares models from every provider on capability, speed and price. When a new model lands, or I need to pick one for a job, I check the rankings here first.
+- [Arena](https://arena.ai/) (formerly LMArena) — People compare two models' answers blind and vote, so it shows how a model feels in use: whose answers people prefer.
+- [OpenRouter Rankings](https://openrouter.ai/rankings) — Ranks models by real usage, so you can see which ones people actually run.
+
 **Development & productivity tools**
 
 - [OpenRouter](https://openrouter.ai/) ⭐ — One interface for models from different providers. For when you want to try different models or build an AI workflow; you'll need to set up an API key.
