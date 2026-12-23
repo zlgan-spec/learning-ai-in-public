@@ -96,6 +96,7 @@
 - [ponytail](https://github.com/DietrichGebert/ponytail) — 帮助 AI 减少不必要的代码和过度设计，让实现更简单。
 - [taste-skill](https://github.com/Leonxlnx/taste-skill) — 给 AI 提供设计审美和视觉规范，改善千篇一律的 AI 生成页面。
 - [ibelick/skills](https://github.com/ibelick/skills) — 一组做界面的 Skills。可以从一个网站或一张图里提取配色、字体和关键元素，也可以整理间距和层级、给现有页面做体检。
+- [Impeccable](https://github.com/pbakaus/impeccable) — 一个做界面的 Skill，带 24 个指令：`critique` 找出最该先改的问题，`distill`、`typeset` 逐项修，`document` 把定下的样子写进 `DESIGN.md`。我借它的思路，把自己做幻灯片的规则写成了一份 `DESIGN.md`。
 - [drawing-diagrams](https://github.com/zlgan-spec/drawing-diagrams) — 我自己维护的 skill，让 AI 把一个仓库的结构或一个想法画成干净的结构图。拆解看不懂的大项目、把自己的想法画出来讲给别人，都靠它；画图本身就是一种学习方式。
 
 **看模型**

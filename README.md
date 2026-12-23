@@ -96,6 +96,7 @@ To see when other agents are worth considering, go to the topic page: [Choosing 
 - [ponytail](https://github.com/DietrichGebert/ponytail) — Helps AI cut unnecessary code and over-engineering, so the result stays simple.
 - [taste-skill](https://github.com/Leonxlnx/taste-skill) — Gives AI design taste and visual guidelines, so pages stop looking like every other AI-generated page.
 - [ibelick/skills](https://github.com/ibelick/skills) — A set of skills for building interfaces. They can extract the palette, fonts and key elements from a site or an image, clean up spacing and hierarchy, and audit an existing page.
+- [Impeccable](https://github.com/pbakaus/impeccable) — One skill for interface design with 24 commands: `critique` finds what to fix first, `distill` and `typeset` fix one thing at a time, and `document` records the result in `DESIGN.md`. I borrowed the idea and wrote the rules for my own slides as a `DESIGN.md`.
 - [drawing-diagrams](https://github.com/zlgan-spec/drawing-diagrams) — A skill I maintain that has AI draw a clean structure diagram of a repo or an idea. I use it to break down big projects I can't read and to turn my own ideas into something I can explain; drawing is itself a way of learning.
 
 **Comparing models**
